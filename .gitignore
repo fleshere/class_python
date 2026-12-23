@@ -1,0 +1,23 @@
+# Virtual environments
+.conda/
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs & local user data
+log/log.txt
+log/log_error.txt
+*.log
+user.json
+
+# Editor & OS
+.vscode/
+Thumbs.db
+.DS_Store
