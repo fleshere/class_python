@@ -78,7 +78,7 @@ class Len(Interface):
             print(f"데미지 {self.damagelist[2]}")
 
 
-class Arch(Interface):
+class Arch(Interface): #017
     def __init__(self): 
         self.name = 'Arch'
         self.damagelist = ini_read(self.name)

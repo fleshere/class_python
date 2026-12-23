@@ -1,7 +1,7 @@
 import json
 
 
-class User():
+class User(): #012
     #생성자
     def __init__(self, name, password):
         self.name = name

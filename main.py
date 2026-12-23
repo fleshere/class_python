@@ -32,7 +32,7 @@ db =  {"junee" : "1234"}
 #             log_record(msg + f" id / pass : {user_id} / {user_pw}")
 #             return False
 
-def auth_menu():
+def auth_menu(): #016
     while True:
         try:
             i = int(input("선택하세요. 1. 가입 / 2. 로그인 / 3. 종료: "))
@@ -64,7 +64,7 @@ def choice(): #005
         elif i == '렌':
             log_record("렌 캐릭터 생성")
             return Len()
-        elif i == '아크':
+        elif i == '아크': #017
             log_record("아크 캐릭터 생성")
             return Arch()
         else:
@@ -74,7 +74,7 @@ def choice(): #005
 
 def main(): #002 
 
-    if auth_menu() == False:
+    if auth_menu() == False: #016
         return False
 
     charic = choice()

@@ -3,7 +3,7 @@ from user.user_db import add_user, load_users
 from log.log import log_record
 
 
-def signup():
+def signup(): #015
     while True:
         user_id = input("아이디를 입력하세요: ")
         user_pw = input("비밀번호를 입력하세요: ")
