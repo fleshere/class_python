@@ -76,3 +76,21 @@ class Len(Interface):
     def _3rd_skill(self): #009
         for i in range(4):
             print(f"데미지 {self.damagelist[2]}")
+
+
+class Arch(Interface):
+    def __init__(self): 
+        self.name = 'Arch'
+        self.damagelist = ini_read(self.name)
+
+    def _1st_skill(self):
+        for i in range(2):
+            print(f"데미지 {self.damagelist[0]}")
+    
+    def _2nd_skill(self):
+        for i in range(3):
+            print(f"데미지 {self.damagelist[1]}")
+
+    def _3rd_skill(self): #009
+        for i in range(4):
+            print(f"데미지 {self.damagelist[2]}")

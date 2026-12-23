@@ -64,6 +64,9 @@ def choice(): #005
         elif i == '렌':
             log_record("렌 캐릭터 생성")
             return Len()
+        elif i == '아크':
+            log_record("아크 캐릭터 생성")
+            return Arch()
         else:
             log_record(f"잘못된 캐릭터 입니다. 캐릭터명:{i} ")
             print("잘못된 캐릭터 입니다. 다시입력해라.\n")
