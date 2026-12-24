@@ -9,12 +9,6 @@ from user.signup import signup
 
 
 
-db =  {"junee" : "1234"}
-#키 아이디 값은 비번
-
-
-
-
 #004
 # def login():
 #     while True:
